@@ -124,7 +124,7 @@
     .work-section .section-kicker { color: #6e6e73; }
     .work-section .section-intro { color: var(--muted); }
     .work-section h2 { color: var(--ink); }
-    .work-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+    .work-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
     .work-card { position: relative; min-height: 420px; display: flex; flex-direction: column; justify-content: space-between; padding: 29px; overflow: hidden; color: var(--ink); background: #fff; border: 1px solid #e5e5ea; border-radius: 20px; }
     .work-card::after { content: ""; position: absolute; right: -38px; bottom: -70px; width: 220px; height: 220px; border: 1px solid rgba(32,124,142,.12); border-radius: 50%; box-shadow: 0 0 0 20px rgba(32,124,142,.035), 0 0 0 42px rgba(32,124,142,.022); }
     .work-card.tadpool { background: radial-gradient(ellipse at 86% 12%, #e7f7f8 0, #fff 48%); }
@@ -162,8 +162,27 @@
     .kul-stars b {font-size:15px; display:block; white-space:nowrap; }
     .kul-stars small {font-size:9px; color:#775f3b; line-height:1.2; display:block;}
     @media(min-width: 901px) and (max-width: 1100px){.work-card{padding:20px}}
-    @media(max-width: 900px){.work-grid{grid-template-columns:1fr 1fr}.work-card.kul{grid-column:1/-1;min-height:350px}.kul-scene{max-width:370px}}
+    @media(max-width: 900px){.work-grid{grid-template-columns:1fr 1fr}.kul-scene{max-width:370px}}
     @media(max-width:680px){.work-card.kul{grid-column:auto;min-height:300px}}
+
+
+    .work-card.olivio { background: radial-gradient(ellipse at 86% 12%, #e5f1e7 0, #fff 50%); }
+    .work-card.olivio::after { border-color: rgba(36,122,82,.15); box-shadow: 0 0 0 20px rgba(36,122,82,.04), 0 0 0 42px rgba(36,122,82,.025); }
+    .olivio .work-symbol, .olivio .work-link { background: #247a52; }
+    .olivio .work-link:hover { background: #174c3c; }
+    .olivio-scene { display:flex; align-items:center; justify-content:center; gap:9px; width:100%; max-width:370px; min-height:140px; padding:14px 10px; border-radius:20px; background:#e7f1e9; color:#174c3c; }
+    .olivio-day { background:white; border-radius:12px; width:58%; padding:10px; box-shadow:0 4px 12px #174c3c18; transform:rotate(-3deg); }
+    .olivio-day b { display:block; font-size:11px; margin-bottom:6px; line-height:1.3; }
+    .olivio-day b span { display:block; color:#247a52; font-size:9px; margin-top:2px; }
+    .olivio-progress { height:6px; border-radius:6px; background:#e3eee5; margin:6px 0; overflow:hidden; }
+    .olivio-progress i { display:block; width:75%; height:100%; border-radius:6px; background:#247a52; }
+    .olivio-job { display:flex; align-items:center; gap:4px; font-size:10px; line-height:1.2; font-weight:600; margin:4px 0; padding:4px 0; }
+    .olivio-job i { font-style:normal; color:#247a52; background:#eff6ef; border-radius:5px; padding:3px 5px; }
+    .olivio-job small { margin-left:auto; color:#527766; font-size:8px; white-space:nowrap; }
+    .olivio-chat { flex:1; max-width:139px; background:#f8fcf8; border-radius:12px; padding:9px 8px; box-shadow:0 4px 12px #174c3c18; transform:rotate(4deg); }
+    .olivio-chat b { display:block; font-size:10px; margin-bottom:4px; }
+    .olivio-chat span { display:block; font-size:9px; line-height:1.25; padding:5px; border-radius:7px; background:#e7f1e9; margin:4px 0; }
+    .olivio-chat span:last-child { background:#247a52; color:#fff; }
 
     .process-section { background: #fbfbfd; }
     .process-list { display: grid; grid-template-columns: repeat(4,1fr); border-top: 1px solid #d2d2d7; }
@@ -394,6 +413,21 @@
               <div class="kul-scene"><div class="kul-routine"><b>My day</b><div class="kul-task"><i>✓</i> Read a book <small>Growth</small></div><div class="kul-task"><i>✓</i> Help at home <small>Kindness</small></div><div class="kul-task"><i>♡</i> Move together</div></div><div class="kul-stars"><span>★</span><b>12 stars</b><small>Every little effort counts.</small></div></div>
             </div>
             <div class="work-content"><h3>Kul</h3><p><strong>Family life, simplified.</strong> A mobile companion that brings family routines, shared plans and kids’ rewards together around the values that matter most.</p><a class="work-link" href="https://kul.dayolabs.com/" target="_blank" rel="noopener noreferrer">Explore Kul</a></div>
+          </article>
+          <article class="work-card olivio">
+            <div class="work-top"><span class="work-label">For gardeners &amp; landscapers</span><span class="work-symbol" aria-hidden="true">O</span></div>
+            <div class="work-visual" aria-hidden="true">
+              <div class="olivio-scene">
+                <div class="olivio-day">
+                  <b>Today's route <span>6 of 8 done</span></b>
+                  <div class="olivio-progress"><i></i></div>
+                  <div class="olivio-job"><i>✓</i> Lawn service <small>Done</small></div>
+                  <div class="olivio-job"><i>⌖</i> Garden care <small>2:00 PM</small></div>
+                </div>
+                <div class="olivio-chat"><b>EN · ES</b><span>Hi, can you trim the hedges?</span><span>¡Hola! ¿Puedes podar los setos?</span></div>
+              </div>
+            </div>
+            <div class="work-content"><h3>Olivio</h3><p><strong>Grow your business, not your paperwork.</strong> Jobs, routes, crews, invoicing and customer messaging for landscaping businesses, with automatic English–Spanish translation.</p><a class="work-link" href="https://olivio.dayolabs.com/" target="_blank" rel="noopener noreferrer">Explore Olivio</a></div>
           </article>
         </div>
       </div>
