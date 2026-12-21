@@ -1,10 +1,19 @@
 {
-  "projects": { "default": "dayolabs-website-d3ae4" },
+  "projects": {
+    "default": "dayolabs-website-d3ae4"
+  },
   "targets": {
     "dayolabs-website-d3ae4": {
       "hosting": {
-        "dayolabs": ["dayolabs-website-d3ae4"],
-        "kul": ["dayolabs-kul-marketing"]
+        "dayolabs": [
+          "dayolabs-website-d3ae4"
+        ],
+        "kul": [
+          "dayolabs-kul-marketing"
+        ],
+        "olivio": [
+          "dayolabs-olivio-marketing"
+        ]
       }
     }
   }

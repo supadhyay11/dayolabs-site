@@ -6,6 +6,7 @@ Separate static websites, one Firebase project, no app backend changes.
 |---|---|
 | sites/dayolabs | dayolabs-website-d3ae4.web.app |
 | sites/kul | dayolabs-kul-marketing.web.app |
+| sites/olivio | dayolabs-olivio-marketing.web.app |
 
 ## One-time setup
 
@@ -16,3 +17,5 @@ Then run **Deploy marketing sites** in GitHub Actions on main, first selecting *
 ## Production custom domains
 
 Do not change the Kul CNAME until the new hosting site is populated and verified. DayoLabs' DNS and email remain unchanged.
+
+For Olivio, select **olivio** in the deployment workflow. The workflow creates the dedicated site if missing. Verify the default Firebase URL and connect olivio.dayolabs.com to that site separately. Existing Kul and DayoLabs targets remain unchanged.

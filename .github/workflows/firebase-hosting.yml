@@ -6,7 +6,7 @@ on:
         description: "Firebase Hosting target"
         required: true
         type: choice
-        options: [kul, dayolabs, both]
+        options: [kul, dayolabs, olivio, both]
         default: kul
 permissions:
   contents: read
@@ -35,6 +35,11 @@ jobs:
           node --check sites/kul/script.js
           grep -q "Privacy policy" sites/dayolabs/privacy.html
           grep -q "Terms of use" sites/dayolabs/terms.html
+          test -s sites/olivio/index.html
+          test -s sites/olivio/es.html
+          test -s sites/olivio/landscaper.webp
+          node --check sites/olivio/script.js
+          node --check sites/olivio/script-es.js
       - id: auth
         uses: google-github-actions/auth@v3
         with:
@@ -50,6 +55,12 @@ jobs:
           case "$TARGET" in
             kul) firebase deploy --only hosting:kul --project dayolabs-website-d3ae4 --non-interactive ;;
             dayolabs) firebase deploy --only hosting:dayolabs --project dayolabs-website-d3ae4 --non-interactive ;;
+            olivio)
+              firebase hosting:sites:list --project dayolabs-website-d3ae4 --json > /tmp/hosting-sites.json
+              if ! grep -q "dayolabs-olivio-marketing" /tmp/hosting-sites.json; then
+                firebase hosting:sites:create dayolabs-olivio-marketing --project dayolabs-website-d3ae4 --non-interactive
+              fi
+              firebase deploy --only hosting:olivio --project dayolabs-website-d3ae4 --non-interactive ;;
             both) firebase deploy --only hosting:kul,hosting:dayolabs --project dayolabs-website-d3ae4 --non-interactive ;;
             *) exit 1 ;;
           esac
