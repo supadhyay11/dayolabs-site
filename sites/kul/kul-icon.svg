@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Kul family app icon concept</title>
+  <desc id="desc">Three family figures gathered together on a warm purple background, with a small golden spark.</desc>
+  <defs>
+    <linearGradient id="bg" x1=".12" y1=".08" x2=".92" y2=".96">
+      <stop offset="0" stop-color="#8965c6"/>
+      <stop offset="1" stop-color="#503477"/>
+    </linearGradient>
+    <linearGradient id="halo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2e9ff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#c4a9ed" stop-opacity=".06"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <circle cx="512" cy="510" r="350" fill="url(#halo)"/>
+  <circle cx="512" cy="510" r="350" fill="none" stroke="#e9dcff" stroke-opacity=".22" stroke-width="5" stroke-dasharray="4 24"/>
+
+  <!-- A small spark: the family's shared hopes. -->
+  <path d="M778 202c13 39 21 47 60 60-39 13-47 21-60 60-13-39-21-47-60-60 39-13 47-21 60-60Z" fill="#ffd36f"/>
+  <circle cx="251" cy="327" r="13" fill="#f4c5ba"/>
+  <circle cx="805" cy="631" r="9" fill="#bde4cb"/>
+
+  <!-- Three simple figures, sharing one warm, open shape. -->
+  <path d="M187 789c7-159 65-250 172-250s165 91 172 250c-44 49-101 73-172 73s-128-24-172-73Z" fill="#ffd1c5"/>
+  <path d="M334 817c8-218 74-339 178-339s170 121 178 339c-46 49-105 74-178 74s-132-25-178-74Z" fill="#fff4d5"/>
+  <path d="M493 789c7-159 65-250 172-250s165 91 172 250c-44 49-101 73-172 73s-128-24-172-73Z" fill="#c8ead3"/>
+
+  <circle cx="359" cy="447" r="80" fill="#ffab98"/>
+  <circle cx="512" cy="386" r="91" fill="#ffe39a"/>
+  <circle cx="665" cy="447" r="80" fill="#9bd6b2"/>
+
+  <!-- Shared heart at the center, kept broad for small-size legibility. -->
+  <path d="M512 709c-19-15-74-56-74-99 0-28 21-48 47-48 14 0 25 7 32 19 7-12 18-19 32-19 26 0 47 20 47 48 0 43-55 84-74 99l-5 4-5-4Z" fill="#76529f"/>
+</svg>
+

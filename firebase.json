@@ -1,0 +1,16 @@
+{
+  "hosting": [
+    {
+      "target": "dayolabs",
+      "public": "sites/dayolabs",
+      "cleanUrls": true,
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+    },
+    {
+      "target": "kul",
+      "public": "sites/kul",
+      "cleanUrls": true,
+      "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+    }
+  ]
+}

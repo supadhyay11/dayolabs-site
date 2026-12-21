@@ -1,0 +1,55 @@
+name: Deploy marketing sites
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Firebase Hosting target"
+        required: true
+        type: choice
+        options: [kul, dayolabs, both]
+        default: kul
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: marketing-firebase-hosting
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Firebase CLI
+        run: npm install --global firebase-tools@16.0.1
+      - name: Validate required assets and legal pages
+        run: |
+          test -s sites/dayolabs/index.html
+          test -s sites/dayolabs/privacy.html
+          test -s sites/dayolabs/terms.html
+          test -s sites/kul/index.html
+          test -s sites/kul/family-breakfast.webp
+          node --check sites/kul/script.js
+          grep -q "Privacy policy" sites/dayolabs/privacy.html
+          grep -q "Terms of use" sites/dayolabs/terms.html
+      - id: auth
+        uses: google-github-actions/auth@v3
+        with:
+          project_id: dayolabs-website-d3ae4
+          workload_identity_provider: projects/710822137391/locations/global/workloadIdentityPools/dayolabs-hosting-ci/providers/github-main
+          service_account: dayolabs-hosting-deploy@dayolabs-website-d3ae4.iam.gserviceaccount.com
+          create_credentials_file: true
+          export_environment_variables: true
+      - name: Deploy selected site
+        env:
+          TARGET: ${{ inputs.site }}
+        run: |
+          case "$TARGET" in
+            kul) firebase deploy --only hosting:kul --project dayolabs-website-d3ae4 --non-interactive ;;
+            dayolabs) firebase deploy --only hosting:dayolabs --project dayolabs-website-d3ae4 --non-interactive ;;
+            both) firebase deploy --only hosting:kul,hosting:dayolabs --project dayolabs-website-d3ae4 --non-interactive ;;
+            *) exit 1 ;;
+          esac
