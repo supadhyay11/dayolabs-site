@@ -28,6 +28,19 @@
         "firebase.json",
         "**/.*",
         "**/node_modules/**"
+      ],
+      "trailingSlash": false,
+      "redirects": [
+        {
+          "source": "/es/",
+          "destination": "/es",
+          "type": 301
+        },
+        {
+          "source": "/es/index.html",
+          "destination": "/es",
+          "type": 301
+        }
       ]
     }
   ]
