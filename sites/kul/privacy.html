@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kul privacy policy</title>
+<link rel="icon" href="/kul-icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kul.dayolabs.com/privacy">
+<style>
+  :root { --ink: #2A2340; --muted: #6B6577; --bg: #FBF8F3; --line: #E8E1D6; --plum: #5B3E96; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { color: var(--ink); } .muted { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 20px; } a { color: var(--plum); }
+  header a { text-decoration: none; font-weight: 800; font-size: 20px; color: var(--ink); }
+  nav.legal { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; display: flex; gap: 16px; flex-wrap: wrap; }
+  details { border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 10px 0; background: #fff; }
+  summary { cursor: pointer; font-weight: 700; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); margin: 0 -4px; padding: env(safe-area-inset-top, 0) 0 2px; }
+  .navback { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 14px 0 4px; font: 600 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; text-decoration: none; color: #4C3380; }
+  .navback:active { opacity: .55; }
+</style>
+</head>
+<body>
+<main>
+  <header><a class="navback" href="/" id="navBack" aria-label="Back">&#8249;&nbsp;Back</a></header>
+
+  <h1>Privacy policy</h1>
+  <p class="muted">Last updated December 16, 2026</p>
+
+  <p>Kul is an app for families to plan their day, keep shared lists, and set goals together. Kul is operated by DayoLabs LLC. This page explains what Kul stores, why, and how you stay in control.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><b>Your sign-in basics.</b> When you sign in with Google or Apple, Kul receives your name and email address (and, from Google, your profile picture). If you use Apple's "hide my email", we receive Apple's private relay address instead. We use these to sign you in and to show your family who added what.</li>
+    <li><b>What your family adds.</b> Routines, tasks, groceries, goals, values, important dates, notes, the names, roles, ages and pets you enter for family members, the home area (a city or zip code) you choose for weekend ideas. Only your family can see what you add.</li>
+    <li><b>Google Calendar, only if you connect it.</b> Kul reads your events live to show them on your day and can add an event when you ask. Calendar events are not stored on Kul's servers. So that you do not have to reconnect every time, Kul keeps one encrypted Google refresh token for your account on its servers, readable only by Kul's backend and never shown to other people. A short-lived access token may also be kept on your own device. Tapping Disconnect in Space revokes the token at Google and deletes it from Kul, and deleting your account deletes it too. You can also remove Kul's access any time in your Google Account's security settings.</li>
+    <li><b>Notifications, only if you turn them on.</b> We store your device's push address, your time zone and the notification choices you make, so we can send reminders at the right time.</li>
+    <li><b>AI assistant links, only if you make one.</b> We store a one-way fingerprint of the link (not the link itself), who created it and when it was last used, so we can recognise it and let you turn it off.</li>
+    <li><b>Basic technical logs</b> kept by our hosting provider for security and to fix problems.</li>
+  </ul>
+  <p>We do not use advertising or tracking cookies and we do not run advertising or analytics services that follow you.</p>
+
+  <h2>Who can see your family's data</h2>
+  <p>Each family has its own private space. Only the people who are members of that family can read or change it. Other Kul families cannot see it. Someone joins your family only with a one-time invite code or link that a member creates. DayoLabs staff do not browse family data; we may access it only to fix a problem you report, to keep Kul secure, or if the law requires.</p>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>To run the app for your family. We do not sell your data, we do not share it for advertising, and we do not use it to train AI models.</li>
+    <li>When you use Ask Kul or other AI features, your question and the family context needed to answer it are sent to an AI service (Google Gemini on Google Cloud, and Perplexity for questions that need a web search) to produce the answer. Where we can, children are described by age and generic labels instead of names, but anything you type yourself (a question, a task, a note) is sent as you wrote it, so please leave out sensitive details. If you connect Claude or another assistant with a private link, that assistant can read your family's day and add or check off items, and what it reads is handled under that assistant's own privacy policy.</li>
+  </ul>
+
+  <h2>Where it is stored and how long</h2>
+  <p>Kul runs on Google Firebase and Google Cloud in the United States. Data is encrypted in transit and at rest by Google. We keep your family's data until you delete it or your account. When a family is deleted, its data is erased from our systems (backups clear within a short period after).</p>
+
+  <h2>Your choices and rights</h2>
+  <ul>
+    <li><b>Export:</b> in Kul, open Settings and choose Export everything to download your family's data.</li>
+    <li><b>Delete:</b> in Settings, choose Delete account and family data. If you are the last adult in the family, the whole family space is erased. Otherwise you leave the family and your sign-in is deleted.</li>
+    <li><b>Calendar:</b> remove Kul's access at any time from your Google Account's security settings.</li>
+    <li><b>Notifications and AI assistant links:</b> turn them off in Settings at any time.</li>
+    <li><b>Other requests:</b> you can ask us to access, correct or delete your information by writing to the address below. California residents have these rights under California law; we do not sell or share personal information as those laws define it.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Kul accounts are for adults. Kul is not directed to children and children do not sign in. Parents and guardians may add their own children's first names and ages (and pets) so Kul can plan the family's day. We use this information only to run Kul for that family and do not use it for advertising. A parent can edit or delete it at any time, or write to us to have it removed. If you believe a child has created an account, contact us and we will delete it.</p>
+
+  <h2>Google user data</h2>
+  <p>Kul's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Kul asks for Google Calendar access only to show your events and to add events you ask for.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy in a significant way, we will tell you in the app or by email before it applies.</p>
+
+  <h2>Contact</h2>
+  <p>DayoLabs LLC, Clayton, California, USA. Questions or requests: <a href="mailto:support@dayolabs.com">support@dayolabs.com</a>.</p>
+
+  <nav class="legal" aria-label="Kul pages"><a href="/terms">Terms of Service</a><a href="/privacy">Privacy policy</a><a href="https://kul-family-agent.web.app/support">Help and support</a></nav>
+</main>
+<script>
+(function () {
+  var b = document.getElementById("navBack");
+  function back() { if (history.length > 1 && document.referrer) history.back(); else location.href = "/"; }
+  b.addEventListener("click", function (e) { e.preventDefault(); back(); });
+  var sx = 0, sy = 0, on = false;
+  document.addEventListener("touchstart", function (e) { var t = e.touches[0]; on = t.clientX < 24; sx = t.clientX; sy = t.clientY; }, { passive: true });
+  document.addEventListener("touchend", function (e) { if (!on) return; on = false; var t = e.changedTouches[0]; if (t.clientX - sx > 70 && Math.abs(t.clientY - sy) < 60) back(); }, { passive: true });
+})();
+</script>
+</body>
+</html>
