@@ -29,7 +29,7 @@
   <header><a class="navback" href="/" id="navBack" aria-label="Back">&#8249;&nbsp;Back</a></header>
 
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated December 16, 2026</p>
+  <p class="muted">Last updated December 23, 2026</p>
 
   <p>Kul is an app for families to plan their day, keep shared lists, and set goals together. Kul is operated by DayoLabs LLC. This page explains what Kul stores, why, and how you stay in control.</p>
 
@@ -51,6 +51,19 @@
   <ul>
     <li>To run the app for your family. We do not sell your data, we do not share it for advertising, and we do not use it to train AI models.</li>
     <li>When you use Ask Kul or other AI features, your question and the family context needed to answer it are sent to an AI service (Google Gemini on Google Cloud, and Perplexity for questions that need a web search) to produce the answer. Where we can, children are described by age and generic labels instead of names, but anything you type yourself (a question, a task, a note) is sent as you wrote it, so please leave out sensitive details. If you connect Claude or another assistant with a private link, that assistant can read your family's day and add or check off items, and what it reads is handled under that assistant's own privacy policy.</li>
+  </ul>
+
+  <h2>How we protect your data</h2>
+  <p>This covers everything Kul holds, including Google Calendar access if you connect it.</p>
+  <ul>
+    <li><b>Encrypted in transit.</b> Kul is served only over HTTPS. Connections between your device, Kul's servers and Google are encrypted with TLS.</li>
+    <li><b>Encrypted at rest.</b> Your family's data is stored in Google Cloud Firestore, which encrypts it at rest.</li>
+    <li><b>Extra protection for your Google Calendar sign-in token.</b> If you connect Google Calendar, the long-lived refresh token is encrypted again by Kul (AES-256-GCM) before it is stored. The encryption key is derived from a secret kept in Google Cloud Secret Manager, never in the app. The record can be read only by Kul's backend, and no app or other person can read it. Your phone only ever receives a short-lived access token (about an hour). Your calendar events themselves are read live and are not stored on Kul's servers.</li>
+    <li><b>Private to your family.</b> Database security rules allow only the members of a family to read or change that family's data. Requests to Kul's servers require a signed-in account, and the server checks that you belong to the family before it does anything.</li>
+    <li><b>Limited staff access.</b> DayoLabs staff do not browse family data. The accounts that manage Kul's servers are limited to the founders and protected with 2-Step Verification.</li>
+    <li><b>Safer pages.</b> Kul sends browser security headers that restrict where scripts can load from and stop the app from being embedded in other sites.</li>
+    <li><b>You can remove access.</b> Disconnect Google Calendar in Space, or remove Kul in your Google Account's security settings, and the stored token is revoked and deleted. Deleting your account erases your data.</li>
+    <li><b>If something goes wrong.</b> If we learn of a security problem that affects your information, we will tell the people affected and fix it promptly.</li>
   </ul>
 
   <h2>Where it is stored and how long</h2>
